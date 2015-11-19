@@ -10,6 +10,8 @@ This list is only a starting point.  Each hardware installation will be unique t
 
 [Touchscreen tablet with a usb port](http://www.microsoftstore.com/store/msca/en_CA/pdp/productID.314888700?icid=en_CA_Surface3_cat_modG_100615) I like the microsoft surface because it doesn't have a keyboard and it has a full size usb port. Would be nice to get it working on an ipad or nexus tablet as well.
 
+[Outback steering valve](http://www.outbackguidance.com/Store/tabid/388/ProductID/301/Default.aspx) and controller with feedback such as [jrk12v12](https://www.pololu.com/product/1393)  
+
 [Ram Mount for tablet](http://www.rammount.com/)
 
 Wire
