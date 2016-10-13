@@ -51,4 +51,9 @@ You should have a few questions at this point...
 
 That should do it.  Now you have a new serial read driver that is reading serial data on uartE and storing the result in a variable that you can do something with.  I am sending the 5 fields of this variable as a mavlink message to my GCS.  The documentation on adding a mavlink message was more complete so I wont say too much about it here.  One thing that took me a little while to figure out was that you need to modify the mavlink xml file on both ends ie on the pixhawk and on your computer that is receiving the messages. 
 
+To install on ubuntu:
+1. use git to download mavlink repository and include pymavlink submodule
+2. replace common xml files in mavlink repository with file from ardupilot tractor_health fork
+3. run setup.py in pymavlink "sudo python setup.py install"
+
 I am sending the serial data from an arduino with a can bus shield that is attached to the can port of my tractor.  It looks for can messages dealing with engine rpm, coolant temp, oil pressure, and fuel level, you can find the [code here](https://github.com/mattdreimer/AutonomousGrainCart/tree/master/ReadJ1939CanBusEngineHealth) I commented out the line that converts the two rpm fields to rpm.  To convert fuel level multiply by 0.4 and the result is the percentage of fuel in the tank. Coolant is 1 degree Celsius per bit with a -40 offset and oil pressure is 4kpa/bit with no offset. You can see more information on this in my [gcs here](https://github.com/mattdreimer/AutonomousGrainCart/blob/master/Gcart.py) just search for "rpm" to quickly get to the relevant section of code.  
